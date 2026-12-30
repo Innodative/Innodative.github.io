@@ -5,13 +5,13 @@ Category: Thoughts
 Tags: AI, predictions
 Slug: predictions-ai-2027
 Summary: Seventeen predictions for AI in 2027, each with odds, a public test, and a date by which I can be shown wrong.
-Draft: true
+Draft: false
 
 <span class="newthought">My role as Chief Disruption Officer</span> at the Gies College of Business is sometimes described, in part, as a futurist. Thus, I decided this year I should lean into this view and publish predictions for the next year. I wrote my first list of AI predictions in August. By November it was out of date. In the space of a few weeks the Nasdaq Composite fell into correction, Nvidia’s chief executive resigned and was reinstated eleven days later, and Anthropic completed the largest public offering on record. So I set the original list aside and started over.
 
 This new list was developed differently. I wrote a new set of predictions without looking at the old one, and then I gave the same assignment to three AI models, one each from Anthropic, OpenAI, and Google, none of which had seen my ideas. Then I put all five lists side by side, the August original included. Six of the first ten predictions below appear in more than one of them. The other four are mine alone, and on one of them I am betting against the machines.
 
-Now, this list isn’t just a top ten list. I was trained as a physicist, which means I provide a prediction with a number, a suggestion on how the prediction can be measured, and a date by which I can be shown to be wrong. In my experience, most forecasts skip these latter parts since they name no event and no date. Each of my predictions thus names an event, gives my odds that it happens in 2027, and says what public evidence will settle it. The first ten, which Gies published, run from most likely to least. Seven more follow them.
+Now, this list isn’t just a top ten list. I was trained as a physicist, which means I provide a prediction with a number, a suggestion on how the prediction can be measured, and a date by which I can be shown to be wrong. In my experience, most forecasts skip these latter parts since they name no event and no date. Each of my predictions thus names an event, gives my odds that it happens in 2027, and says what public evidence will settle it. The first ten, which [Gies published](https://giesbusiness.illinois.edu/news/2026/12/28/ten-predictions-for-ai-in-2027), run from most likely to least. Seven more follow them.
 
 Noted physicist Richard Feynman said in a memorable commencement address at Caltech that you must not fool yourself, and that you are the easiest person to fool.{% marginnote "mn-feynman" "Richard P. Feynman, ‘Cargo Cult Science,’ Caltech’s 1974 commencement address, printed in *Engineering and Science*, June 1974. [Read the address](https://calteches.library.caltech.edu/51/2/CargoCult.htm)." %} If I were to revisit his pronouncement, I might state that everyone agrees AI will reshape work. They just doubt it will reshape theirs. This list is my attempt not to fool myself, so in December 2027 we will learn if I succeeded.
 
